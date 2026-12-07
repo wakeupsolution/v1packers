@@ -3149,3 +3149,210 @@ textarea.contact-input {
     transition: none !important;
   }
 }
+
+
+/* =========================================
+   SERVICES PAGE - RESPONSIVE DESIGN
+========================================= */
+
+.services-page {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.service-list-wrapper {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.service-detail-section {
+  width: 100%;
+  overflow: hidden;
+}
+
+.service-card-grid {
+  width: 100%;
+  min-width: 0;
+}
+
+.service-image-reveal,
+.service-content-reveal {
+  width: 100%;
+  min-width: 0;
+}
+
+.service-image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  border-radius: 25px;
+}
+
+.service-main-image {
+  display: block;
+  width: 100%;
+  height: 440px;
+  max-width: 100%;
+  object-fit: cover;
+  border-radius: 25px;
+}
+
+.service-image-wrapper > div {
+  pointer-events: none;
+}
+
+/* Scroll animation */
+.service-reveal {
+  opacity: 0;
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+.service-from-left {
+  transform: translateX(-35px);
+}
+
+.service-from-right {
+  transform: translateX(35px);
+}
+
+.service-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+  .service-detail-section > div {
+    padding: 34px 16px !important;
+  }
+
+  .service-card-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 25px;
+  }
+
+  .service-image-reveal {
+    order: 1 !important;
+    width: 100%;
+  }
+
+  .service-content-reveal {
+    order: 2 !important;
+    width: 100%;
+  }
+
+  .service-image-wrapper {
+    width: 100%;
+    border-radius: 18px;
+  }
+
+  .service-main-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 18px;
+  }
+
+  .service-image-wrapper > div {
+    border-radius: 18px;
+  }
+
+  .service-content-reveal > div {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .service-content-reveal h2 {
+    font-size: 26px;
+    line-height: 1.25;
+  }
+
+  .service-content-reveal h3 {
+    font-size: 19px;
+    line-height: 1.4;
+  }
+
+  .service-content-reveal p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .service-content-reveal .service-feature-item {
+    width: 100%;
+  }
+
+  .service-content-reveal .service-primary-btn,
+  .service-content-reveal .service-call-btn {
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Disable horizontal animation movement on mobile */
+  .service-from-left,
+  .service-from-right {
+    transform: translateY(20px);
+  }
+
+  .service-visible {
+    transform: translateY(0);
+  }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+  .service-detail-section > div {
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+  }
+
+  .service-main-image {
+    height: 230px;
+  }
+
+  .service-image-wrapper {
+    border-radius: 16px;
+  }
+
+  .service-content-reveal h2 {
+    font-size: 24px;
+  }
+
+  .service-content-reveal .flex-wrap {
+    gap: 10px;
+  }
+
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+  .service-card-grid {
+    gap: 30px;
+  }
+
+  .service-main-image {
+    height: 340px;
+  }
+
+}

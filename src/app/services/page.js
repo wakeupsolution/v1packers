@@ -234,10 +234,9 @@ groupage: (
    SERVICE PAGE
 ========================================= */
 
+
 export default function Services() {
   const pageRef = useRef(null);
-
-  /* SCROLL ANIMATION */
 
   useEffect(() => {
     const elements =
@@ -262,65 +261,51 @@ export default function Services() {
         });
       },
       {
-        threshold: 0.15,
-        rootMargin: "0px 0px -40px 0px",
+        threshold: 0.1,
+        rootMargin: "0px 0px -30px 0px",
       }
     );
 
-    elements.forEach((element) => {
-      observer.observe(element);
-    });
+    elements.forEach((element) => observer.observe(element));
 
     return () => observer.disconnect();
   }, []);
 
+  const iconTypes = [
+    "home",
+    "office",
+    "packing",
+    "truck",
+    "bike",
+    "car",
+    "groupage",
+  ];
 
   return (
-    <main
-      ref={pageRef}
-      className="overflow-hidden bg-white"
-    >
+    <main ref={pageRef} className="services-page bg-white">
 
-      {/* =====================================
-          SECTION 1 - HERO BANNER
-      ====================================== */}
-
-      <section className="relative min-h-[420px] md:min-h-[480px] flex items-center overflow-hidden ">
-
-        {/* BACKGROUND IMAGE */}
+      {/* HERO */}
+      <section className="relative min-h-[420px] md:min-h-[480px] flex items-center overflow-hidden">
 
         <div
-          className="absolute inset-0 bg-cover bg-center services-hero-image"
+          className="absolute inset-0 bg-cover bg-center"
           style={{
             backgroundImage: "url('/images/alterimage.jpg')",
           }}
         />
 
-        {/* OVERLAY */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#061F38]/95 via-[#082D52]/85 to-[#082D52]/55" />
 
-       <div className="absolute inset-0 bg-gradient-to-r from-[#061F38]/95 via-[#082D52]/85 to-[#082D52]/55" />
+        <div className="absolute -right-32 -top-32 w-96 h-96 border border-white/10 rounded-full" />
 
-        {/* DECORATIONS */}
+        <div className="absolute -right-16 -top-16 w-72 h-72 border border-white/10 rounded-full" />
 
-        <div className="absolute -right-32 -top-32 w-96 h-96 border border-white/10 rounded-full"></div>
-
-        <div className="absolute -right-16 -top-16 w-72 h-72 border border-white/10 rounded-full"></div>
-
-
-        {/* CONTENT */}
-
-        <div className="relative z-10 max-w-[1300px] mx-auto w-full px-6 lg:px-8 py-24">
+        <div className="relative z-10 max-w-[1300px] mx-auto w-full px-5 sm:px-6 lg:px-8 py-20 md:py-24">
 
           <div className="max-w-3xl">
 
-            {/* BREADCRUMB */}
-
             <div className="flex items-center gap-3 text-sm text-white/65 mb-7">
-
-              <Link
-                href="/"
-                className="hover:text-[#F58A24] transition"
-              >
+              <Link href="/" className="hover:text-[#F58A24] transition">
                 Home
               </Link>
 
@@ -329,26 +314,19 @@ export default function Services() {
               <span className="text-[#F58A24] font-semibold">
                 Services
               </span>
-
             </div>
 
+            <span className="inline-flex items-center gap-3 bg-white/10 border border-white/20 rounded-full px-4 sm:px-5 py-3">
 
-            {/* LABEL */}
+              <span className="w-2 h-2 bg-[#F37405] rounded-full animate-pulse" />
 
-            <span className="inline-flex items-center gap-3 bg-white/10 border border-white/20 rounded-full px-5 py-3">
-
-              <span className="w-2 h-2 bg-[#F37405] rounded-full animate-pulse"></span>
-
-              <span className="text-white text-xs font-bold tracking-[2px]">
+              <span className="text-white text-[10px] sm:text-xs font-bold tracking-[2px]">
                 OUR PACKING & MOVING SERVICES
               </span>
 
             </span>
 
-
-            {/* HEADING */}
-
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-tight tracking-[-2px] mt-7">
+            <h1 className="text-3xl sm:text-5xl md:text-6xl font-extrabold text-white leading-tight tracking-[-1px] md:tracking-[-2px] mt-7">
 
               Moving Made Easy.
 
@@ -360,10 +338,7 @@ export default function Services() {
 
             </h1>
 
-
-            {/* DESCRIPTION */}
-
-            <p className="text-white/75 text-base md:text-lg leading-8 mt-6 max-w-2xl">
+            <p className="text-white/75 text-sm sm:text-base md:text-lg leading-7 md:leading-8 mt-6 max-w-2xl">
 
               Discover complete packing, household shifting,
               office relocation and transportation solutions
@@ -371,22 +346,13 @@ export default function Services() {
 
             </p>
 
+            <div className="flex flex-wrap gap-3 sm:gap-4 mt-8">
 
-            {/* BUTTONS */}
-
-            <div className="flex flex-wrap gap-4 mt-9">
-
-              <Link
-                href="/contact"
-                className="service-primary-btn"
-              >
+              <Link href="/contact" className="service-primary-btn">
                 Get Free Quote →
               </Link>
 
-              <a
-                href="tel:7200002310"
-                className="service-outline-btn"
-              >
+              <a href="tel:7200002310" className="service-outline-btn">
                 Call 72000 02310
               </a>
 
@@ -395,15 +361,11 @@ export default function Services() {
           </div>
 
         </div>
-
       </section>
 
 
-      {/* =====================================
-          SECTION 2 - INTRODUCTION
-      ====================================== */}
-
-      <section className="py-20 px-6 bg-white">
+      {/* INTRODUCTION */}
+      <section className="py-10 md:py-20 px-5 sm:px-6 bg-white">
 
         <div className="max-w-[900px] mx-auto text-center">
 
@@ -412,22 +374,17 @@ export default function Services() {
           </span>
 
           <h2 className="section-title mt-5">
-
             Complete Moving Solutions
-
             <span className="text-[#F37405]">
               {" "}Under One Roof.
             </span>
-
           </h2>
 
-          <p className="section-description mt-6">
-
+          <p className="section-description mt-5 md:mt-6">
             Every relocation has different requirements.
             Explore our professional packing, moving and
             transportation services designed to make your
             next move more convenient.
-
           </p>
 
         </div>
@@ -435,62 +392,46 @@ export default function Services() {
       </section>
 
 
-      {/* =====================================
-          SECTION 3 - SIX SERVICES
-      ====================================== */}
-
+      {/* SERVICE CARDS */}
       <div className="service-list-wrapper">
 
         {services.map((service, index) => {
-
           const imageFirst = index % 2 === 0;
 
-
-          /* IMAGE CONTENT */
-
           const imageContent = (
-
             <div
+              key={`image-${service.number}`}
               className={`service-reveal service-image-reveal ${
                 imageFirst
                   ? "service-from-left"
                   : "service-from-right"
+              } order-1 ${
+                imageFirst ? "lg:order-1" : "lg:order-2"
               }`}
             >
 
-              <div className="service-image-wrapper group">
-
-                {/* MAIN IMAGE */}
+              <div className="service-image-wrapper group relative">
 
                 <img
                   src={service.image}
                   alt={service.imageAlt}
                   loading={index === 0 ? "eager" : "lazy"}
-                  className="w-full h-[320px] md:h-[440px] object-cover rounded-[25px] transition duration-700 group-hover:scale-105"
+                  className="service-main-image transition duration-700 group-hover:scale-105"
                 />
 
+                <div className="absolute inset-0 bg-gradient-to-t from-[#082D52]/55 via-transparent to-transparent pointer-events-none" />
 
-                {/* IMAGE OVERLAY */}
+                <div className="absolute top-4 left-4 md:top-6 md:left-6 bg-white rounded-xl px-4 md:px-5 py-2 md:py-3 shadow-xl">
 
-                <div className="absolute inset-0 bg-gradient-to-t from-[#082D52]/55 via-transparent to-transparent rounded-[25px]"></div>
-
-
-                {/* IMAGE NUMBER */}
-
-                <div className="absolute top-6 left-6 bg-white rounded-xl px-5 py-3 shadow-xl">
-
-                  <span className="text-[#F37405] font-extrabold text-xl">
+                  <span className="text-[#F37405] font-extrabold text-lg md:text-xl">
                     {service.number}
                   </span>
 
                 </div>
 
+                <div className="absolute bottom-4 left-4 right-4 md:bottom-6 md:left-6">
 
-                {/* IMAGE LABEL */}
-
-                <div className="absolute bottom-6 left-6 right-6">
-
-                  <span className="inline-block bg-[#F37405] text-white text-xs font-bold tracking-wider px-4 py-2.5 rounded-full">
+                  <span className="inline-block bg-[#F37405] text-white text-[10px] md:text-xs font-bold tracking-wider px-3 md:px-4 py-2 md:py-2.5 rounded-full">
                     {service.label}
                   </span>
 
@@ -499,50 +440,33 @@ export default function Services() {
               </div>
 
             </div>
-
           );
 
 
-          /* TEXT CONTENT */
-
           const textContent = (
-
             <div
+              key={`content-${service.number}`}
               className={`service-reveal service-content-reveal ${
                 imageFirst
                   ? "service-from-right"
                   : "service-from-left"
+              } order-2 ${
+                imageFirst ? "lg:order-2" : "lg:order-1"
               }`}
             >
 
-              <div className="max-w-xl">
+              <div className="max-w-xl w-full min-w-0">
 
-
-                {/* SERVICE ICON AND LABEL */}
-
+                {/* ICON AND LABEL */}
                 <div className="flex items-center gap-4">
 
-                  <div className="service-detail-icon">
-
-                    <ServiceIcon
-                      type={
-                        [
-                          "home",
-                          "office",
-                          "packing",
-                          "truck",
-                          "bike",
-                          "car",
-                        ][index]
-                      }
-                    />
-
+                  <div className="service-detail-icon shrink-0">
+                    <ServiceIcon type={iconTypes[index]} />
                   </div>
 
+                  <div className="min-w-0">
 
-                  <div>
-
-                    <span className="text-[#F37405] font-extrabold text-xs tracking-[2px]">
+                    <span className="text-[#F37405] font-extrabold text-[10px] sm:text-xs tracking-[2px]">
                       {service.label}
                     </span>
 
@@ -555,48 +479,36 @@ export default function Services() {
                 </div>
 
 
-                {/* HEADING */}
-
-                <h2 className="text-3xl md:text-4xl font-extrabold text-[#082D52] leading-tight tracking-[-1px] mt-7">
-
+                {/* TITLE */}
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#082D52] leading-tight tracking-[-1px] mt-5 md:mt-7">
                   {service.title}
-
                 </h2>
 
 
                 {/* HIGHLIGHT */}
-
-                <h3 className="text-xl md:text-2xl font-bold text-[#F37405] mt-4">
-
+                <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-[#F37405] mt-3 md:mt-4">
                   {service.highlight}
-
                 </h3>
 
 
                 {/* DESCRIPTION */}
-
-                <p className="text-gray-500 text-base leading-8 mt-6">
-
+                <p className="text-gray-500 text-sm sm:text-base leading-7 md:leading-8 mt-4 md:mt-6">
                   {service.description}
-
                 </p>
 
 
                 {/* FEATURES */}
-
-                <div className="grid sm:grid-cols-2 gap-x-5 gap-y-4 mt-8">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-3 mt-6 md:mt-8">
 
                   {service.features.map((feature, featureIndex) => (
 
                     <div
                       key={featureIndex}
-                      className="flex items-center gap-3 service-feature-item"
+                      className="flex items-center gap-3 service-feature-item min-w-0"
                     >
 
                       <span className="w-7 h-7 shrink-0 rounded-full bg-orange-50 text-[#F37405] flex items-center justify-center font-bold text-sm">
-
                         ✓
-
                       </span>
 
                       <span className="text-[#082D52] text-sm font-semibold">
@@ -611,15 +523,13 @@ export default function Services() {
 
 
                 {/* BUTTONS */}
-
-                <div className="flex flex-wrap gap-4 mt-10">
+                <div className="flex flex-wrap gap-3 md:gap-4 mt-7 md:mt-10">
 
                   <Link
                     href="/contact"
                     className="service-primary-btn"
                   >
-                    Enquire Now
-                    <span>→</span>
+                    Enquire Now <span>→</span>
                   </Link>
 
                   <a
@@ -634,14 +544,10 @@ export default function Services() {
               </div>
 
             </div>
-
           );
 
 
-          /* ALTERNATING LAYOUT */
-
           return (
-
             <section
               key={service.number}
               className={`service-detail-section ${
@@ -651,28 +557,18 @@ export default function Services() {
               }`}
             >
 
-              <div className="max-w-[1300px] mx-auto px-6 lg:px-8 py-20">
+              <div className="max-w-[1300px] mx-auto px-4 sm:px-6 lg:px-8 py-9 md:py-20">
 
-                <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <div className="service-card-grid grid grid-cols-1 lg:grid-cols-2 gap-7 md:gap-10 lg:gap-16 items-center">
 
-                  {imageFirst ? (
-                    <>
-                      {imageContent}
-                      {textContent}
-                    </>
-                  ) : (
-                    <>
-                      {textContent}
-                      {imageContent}
-                    </>
-                  )}
+                  {imageContent}
+                  {textContent}
 
                 </div>
 
               </div>
 
             </section>
-
           );
 
         })}
@@ -680,16 +576,12 @@ export default function Services() {
       </div>
 
 
-      {/* =====================================
-          SECTION 4 - CONTACT CTA
-      ====================================== */}
+      {/* CONTACT CTA */}
+      <section className="relative overflow-hidden bg-[#082D52] py-14 md:py-20 px-5 md:px-6">
 
-      <section className="relative overflow-hidden bg-[#082D52] py-20 px-6">
+        <div className="absolute -right-20 -top-32 w-96 h-96 bg-[#F37405]/20 rounded-full blur-3xl" />
 
-        <div className="absolute -right-20 -top-32 w-96 h-96 bg-[#F37405]/20 rounded-full blur-3xl"></div>
-
-        <div className="absolute -left-20 -bottom-32 w-80 h-80 bg-blue-400/10 rounded-full blur-3xl"></div>
-
+        <div className="absolute -left-20 -bottom-32 w-80 h-80 bg-blue-400/10 rounded-full blur-3xl" />
 
         <div className="max-w-[1100px] mx-auto relative z-10 text-center">
 
@@ -697,36 +589,22 @@ export default function Services() {
             READY TO MOVE?
           </span>
 
-
-          <h2 className="text-3xl md:text-5xl font-extrabold text-white leading-tight mt-6">
-
+          <h2 className="text-2xl sm:text-3xl md:text-5xl font-extrabold text-white leading-tight mt-5 md:mt-6">
             Let's Make Your Next Move Easier.
-
           </h2>
 
-
-          <p className="text-white/65 text-base md:text-lg leading-8 max-w-2xl mx-auto mt-5">
-
+          <p className="text-white/65 text-sm sm:text-base md:text-lg leading-7 md:leading-8 max-w-2xl mx-auto mt-5">
             Contact our team to discuss your relocation requirements
             and get a moving quotation.
-
           </p>
 
+          <div className="flex flex-wrap justify-center gap-3 md:gap-4 mt-8">
 
-          <div className="flex flex-wrap justify-center gap-4 mt-9">
-
-            <Link
-              href="/contact"
-              className="service-primary-btn"
-            >
+            <Link href="/contact" className="service-primary-btn">
               Get Your Free Quote →
             </Link>
 
-
-            <a
-              href="tel:7200002310"
-              className="service-outline-btn"
-            >
+            <a href="tel:7200002310" className="service-outline-btn">
               Call 72000 02310
             </a>
 
