@@ -161,24 +161,22 @@ export default function GalleryPage() {
           </div>
 
           {/* IMAGE GRID */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
 
             {galleryImages.map((image, index) => (
 
-              <div
-                key={index}
-                onClick={() => setSelectedImage(image)}
-                className="group relative h-[280px] md:h-[320px] overflow-hidden rounded-xl cursor-pointer bg-gray-100"
-              >
-
-                <img
-                  src={image}
-                  alt={`V1 Packers and Movers project ${index + 1}`}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                  loading="lazy"
-                />
-
-              </div>
+             <div
+  key={index}
+  onClick={() => setSelectedImage(image)}
+  className="group relative h-[160px] sm:h-[220px] md:h-[320px] overflow-hidden rounded-xl cursor-pointer bg-gray-100"
+>
+  <img
+    src={image}
+    alt={`V1 Packers and Movers project ${index + 1}`}
+    className="absolute inset-0 w-full h-full object-cover object-center scale-110 group-hover:scale-125 transition-transform duration-700"
+    loading="lazy"
+  />
+</div>
 
             ))}
 

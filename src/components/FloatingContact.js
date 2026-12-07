@@ -11,19 +11,19 @@ const socialLinks = [
   {
     name: "WhatsApp",
     icon: <FaWhatsapp />,
-    link: "https://wa.me/917200002310",
+    link: "https://wa.me/919444414331",
     className: "float-whatsapp",
   },
   {
     name: "Instagram",
     icon: <FaInstagram />,
-    link: "https://www.instagram.com/",
+    link: "https://www.instagram.com/v1packersandmoverschennai/",
     className: "float-instagram",
   },
   {
     name: "Facebook",
     icon: <FaFacebookF />,
-    link: "https://www.facebook.com/",
+    link: "https://www.facebook.com/profile.php?id=61597448600044",
     className: "float-facebook",
   },
   {

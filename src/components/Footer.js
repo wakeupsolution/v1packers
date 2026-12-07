@@ -51,7 +51,7 @@ export default function Footer() {
 
               {/* FACEBOOK */}
               <a
-                href="https://www.facebook.com/"
+                href="https://www.facebook.com/profile.php?id=61597448600044"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook"
@@ -64,7 +64,7 @@ export default function Footer() {
 
               {/* INSTAGRAM */}
               <a
-                href="https://www.instagram.com/"
+                href="https://www.instagram.com/v1packersandmoverschennai/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
@@ -242,7 +242,7 @@ export default function Footer() {
 
             {/* WHATSAPP BUTTON */}
             <a
-              href="https://wa.me/917200002310"
+              href="https://wa.me/919444414331"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-3 mt-7 w-full bg-[#F37405] hover:bg-[#F58A24] text-white py-3.5 px-5 rounded-lg font-bold text-sm transition-all duration-300 hover:-translate-y-1"

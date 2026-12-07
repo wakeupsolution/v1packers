@@ -110,7 +110,7 @@ Location Page: ${location}
 Thank you.
     `;
 
-    const whatsappURL = `https://wa.me/917200002310?text=${encodeURIComponent(
+    const whatsappURL = `https://wa.me/919444414331?text=${encodeURIComponent(
       whatsappMessage
     )}`;
 
@@ -194,7 +194,7 @@ Thank you.
               </a>
 
               <a
-                href="https://wa.me/917200002310"
+                href="https://wa.me/919444414331"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-lg border-2 border-[#082D52] px-7 py-4 font-bold text-[#082D52] transition hover:bg-[#082D52] hover:text-white"
@@ -599,7 +599,7 @@ Thank you.
             </a>
 
             <a
-              href="https://wa.me/917200002310"
+              href="https://wa.me/919444414331"
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-lg bg-[#082D52] px-7 py-4 font-bold text-white transition hover:bg-[#061F38]"

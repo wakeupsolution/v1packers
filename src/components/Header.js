@@ -96,9 +96,9 @@ export default function Header() {
                 key={type}
                 href={
                   type === "facebook"
-                    ? "https://www.facebook.com/"
+                    ? "https://www.facebook.com/profile.php?id=61597448600044"
                     : type === "instagram"
-                    ? "https://www.instagram.com/"
+                    ? "https://www.instagram.com/v1packersandmoverschennai/"
                     : "https://www.youtube.com/"
                 }
                 target="_blank"

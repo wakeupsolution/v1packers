@@ -1,7 +1,7 @@
 import Link from "next/link";
 import HeroSlider from "@/components/HeroSlider";
 import Reviews from "@/components/Reviews";
-
+import GalleryCarousel from "@/components/GalleryCarousel";
 
 const services = [
   {
@@ -404,7 +404,7 @@ export default function Home() {
                 </a>
 
                 <a
-                  href="https://wa.me/917200002310"
+                  href="https://wa.me/919444414331"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="border border-white/50 text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-[#082D52] transition duration-300"
@@ -423,7 +423,7 @@ export default function Home() {
                   href="tel:7200002310"
                   className="text-white font-semibold text-sm"
                 >
-                  ☎ 98403 33598
+                  ☎ 72000 02310
                 </a>
 
                 <a
@@ -739,388 +739,479 @@ export default function Home() {
     SOUTH INDIA MOVING NETWORK
 ========================================= */}
 
-<section className="relative overflow-hidden bg-[#F7F8FA] py-24 px-6">
+{/* =========================================
+    V1 PACKERS & MOVERS - SERVICE NETWORK
+========================================= */}
+
+<section className="relative overflow-hidden bg-[#F7F8FA] py-20 md:py-24 px-6">
 
   {/* BACKGROUND DECORATION */}
 
-  <div className="absolute top-0 right-0 w-96 h-96 bg-orange-100/40 rounded-full blur-3xl"></div>
-  <div className="absolute bottom-0 left-0 w-80 h-80 bg-blue-100/40 rounded-full blur-3xl"></div>
+  <div className="absolute top-0 right-0 w-96 h-96 bg-orange-100/40 rounded-full blur-3xl pointer-events-none"></div>
+  <div className="absolute bottom-0 left-0 w-80 h-80 bg-blue-100/40 rounded-full blur-3xl pointer-events-none"></div>
 
   <div className="max-w-[1300px] mx-auto relative z-10">
 
-    <div className="grid lg:grid-cols-2 gap-16 items-center">
+    {/* =====================================
+        SECTION HEADER
+    ====================================== */}
 
-      {/* LEFT CONTENT */}
+    <div className="text-center mb-16">
 
-      <div>
+      <div className="inline-flex items-center gap-3 bg-white border border-orange-100 rounded-full px-5 py-2.5 shadow-sm">
 
-        <div className="inline-flex items-center gap-3 bg-white border border-orange-100 rounded-full px-5 py-2.5 shadow-sm">
+        <span className="w-2.5 h-2.5 rounded-full bg-[#F37405] animate-pulse"></span>
 
-          <span className="w-2.5 h-2.5 rounded-full bg-[#F37405] animate-pulse"></span>
+        <span className="text-[#082D52] text-xs font-bold tracking-[2px]">
+          OUR SERVICE NETWORK
+        </span>
 
-          <span className="text-[#082D52] text-xs font-bold tracking-[2px]">
-            OUR REGIONAL NETWORK
+      </div>
+
+      <h2 className="text-3xl md:text-5xl xl:text-[56px] leading-tight font-extrabold text-[#082D52] tracking-tight mt-7">
+
+        Moving Beyond{" "}
+
+        <span className="text-[#F37405]">
+          Boundaries.
+        </span>
+
+        <br />
+
+        Connecting South India.
+
+      </h2>
+
+      <p className="text-gray-500 text-base md:text-lg leading-8 mt-6 max-w-3xl mx-auto">
+
+        From major Chennai neighbourhoods to interstate destinations,
+        V1 Packers & Movers provides reliable household shifting,
+        office relocation and transportation services across South India.
+
+      </p>
+
+    </div>
+
+
+    {/* =====================================
+        CHENNAI LOCAL SERVICE AREAS
+    ====================================== */}
+
+    <div className="mb-16">
+
+      <div className="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8">
+
+        <div>
+
+          <span className="text-[#F37405] text-xs font-bold tracking-[2px]">
+            LOCAL SERVICE COVERAGE
           </span>
+
+          <h3 className="text-2xl md:text-3xl font-extrabold text-[#082D52] mt-3">
+            Major Service Areas in Chennai
+          </h3>
+
+          <p className="text-gray-500 mt-3 leading-7">
+            Professional packing and moving services across Chennai and surrounding locations.
+          </p>
 
         </div>
 
+        <div className="inline-flex items-center gap-2 bg-orange-50 text-[#F37405] px-5 py-3 rounded-full text-sm font-bold w-fit">
 
-        <h2 className="text-4xl md:text-5xl xl:text-[58px] leading-[1.15] font-extrabold text-[#082D52] tracking-[-2px] mt-7">
+          <span className="w-2 h-2 bg-[#F37405] rounded-full animate-pulse"></span>
 
-          Moving Beyond
-
-          <br />
-
-          <span className="relative inline-block text-[#F37405]">
-            Boundaries.
-
-          </span>
-
-          <br />
-
-          Connecting South India.
-
-        </h2>
-
-
-        <p className="text-gray-500 text-base md:text-lg leading-8 mt-7 max-w-xl">
-
-          From the vibrant cities of Tamil Nadu to the beautiful
-          landscapes of Kerala, Karnataka and Andhra Pradesh,
-          V1 Packers & Movers provides relocation solutions
-          across South India.
-
-        </p>
-
-
-        {/* COVERAGE HIGHLIGHTS */}
-
-        <div className="grid grid-cols-2 gap-4 mt-9">
-
-          <div className="flex items-center gap-4 bg-white p-4 rounded-2xl border border-gray-100 shadow-sm">
-
-            <div className="w-12 h-12 rounded-xl bg-orange-50 flex items-center justify-center">
-
-              <svg className="w-6 h-6 text-[#F37405]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-                <path d="M12 22s8-4.5 8-12a8 8 0 1 0-16 0c0 7.5 8 12 8 12Z"/>
-                <circle cx="12" cy="10" r="2.5"/>
-              </svg>
-
-            </div>
-
-            <div>
-              <h3 className="text-2xl font-extrabold text-[#082D52]">04</h3>
-              <p className="text-xs font-semibold text-gray-500">
-                States Covered
-              </p>
-            </div>
-
-          </div>
-
-
-          <div className="flex items-center gap-4 bg-white p-4 rounded-2xl border border-gray-100 shadow-sm">
-
-            <div className="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center">
-
-              <svg className="w-6 h-6 text-[#034D98]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-                <path d="M3 7h18M5 7l2 14h10l2-14M9 7V4h6v3"/>
-                <path d="M9 12h6M9 16h6"/>
-              </svg>
-
-            </div>
-
-            <div>
-              <h3 className="text-xl font-extrabold text-[#082D52]">
-                End-to-End
-              </h3>
-
-              <p className="text-xs font-semibold text-gray-500">
-                Moving Solutions
-              </p>
-            </div>
-
-          </div>
+          06 Major Locations
 
         </div>
-
-
-        {/* SERVICE TAGS */}
-
-        <div className="flex flex-wrap gap-3 mt-8">
-
-          {["Home Relocation", "Office Shifting", "Packing", "Transportation"].map((item, index) => (
-
-            <span
-              key={index}
-              className="px-4 py-2 bg-white border border-gray-200 rounded-full text-xs font-semibold text-[#082D52] hover:border-[#F37405] hover:text-[#F37405] transition"
-            >
-              ✓ {item}
-            </span>
-
-          ))}
-
-        </div>
-
-
-        {/* BUTTON */}
-
-        <Link
-          href="/contact"
-          className="inline-flex items-center gap-4 mt-10 bg-[#F37405] text-white px-8 py-4 rounded-full font-bold text-sm shadow-lg shadow-orange-200 hover:bg-[#082D52] hover:-translate-y-1 transition-all duration-300 group"
-        >
-
-          Plan Your Move With Us
-
-          <span className="text-xl group-hover:translate-x-2 transition-transform">
-            →
-          </span>
-
-        </Link>
 
       </div>
 
 
-      {/* RIGHT SIDE - REGIONAL NETWORK DESIGN */}
+      {/* LOCAL AREA CARDS */}
 
-      <div className="relative">
+      <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
 
-        <div className="coverage-panel relative overflow-hidden rounded-[30px] bg-[#082D52] p-7 md:p-10 shadow-2xl shadow-blue-950/20">
+        {[
+          "Medavakkam",
+          "Mambakkam",
+          "Chengalpattu",
+          "Sithalapakkam",
+          "Sembakkam",
+          "Vandalur",
+        ].map((area, index) => (
 
-          {/* DECORATIVE BACKGROUND */}
+          <div
+            key={area}
+            className="group bg-white p-5 md:p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:border-[#F37405]/40 hover:-translate-y-1 transition-all duration-300"
+          >
 
-          <div className="absolute -top-32 -right-20 w-80 h-80 bg-[#F37405]/20 rounded-full blur-3xl"></div>
+            <div className="flex items-center justify-between gap-2">
 
-          <div className="absolute -bottom-32 -left-20 w-80 h-80 bg-blue-400/20 rounded-full blur-3xl"></div>
+              <div className="w-11 h-11 rounded-xl bg-orange-50 flex items-center justify-center text-[#F37405] group-hover:bg-[#F37405] group-hover:text-white transition">
 
+                <svg
+                  className="w-5 h-5"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                >
+                  <path d="M12 22s8-4.5 8-12a8 8 0 1 0-16 0c0 7.5 8 12 8 12Z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
 
-          {/* PANEL HEADER */}
+              </div>
 
-          <div className="relative z-10 flex items-center justify-between gap-4">
-
-            <div>
-
-              <span className="text-[#F58A24] text-xs font-bold tracking-[3px]">
-                V1 CONNECT
+              <span className="text-gray-300 font-bold text-sm">
+                0{index + 1}
               </span>
 
-              <h3 className="text-white text-2xl md:text-3xl font-extrabold mt-2">
-                South India Network
-              </h3>
-
-              <p className="text-white/50 text-sm mt-2">
-                Our regional service coverage
-              </p>
-
             </div>
 
+            <h4 className="text-[#082D52] font-extrabold text-base md:text-xl mt-5">
+              {area}
+            </h4>
 
-            <div className="w-14 h-14 rounded-2xl bg-white/10 border border-white/10 flex items-center justify-center">
+            <p className="text-gray-400 text-xs md:text-sm mt-2">
+              Packing & Moving Services
+            </p>
 
-              <svg className="w-8 h-8 text-[#F58A24]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">
-                <path d="M12 22s8-4.5 8-12a8 8 0 1 0-16 0c0 7.5 8 12 8 12Z"/>
-                <circle cx="12" cy="10" r="2.5"/>
-              </svg>
+            <div className="w-0 group-hover:w-12 h-1 bg-[#F37405] rounded-full mt-4 transition-all duration-500"></div>
+
+          </div>
+
+        ))}
+
+      </div>
+
+    </div>
+
+
+    {/* =====================================
+        SOUTH INDIA STATE COVERAGE
+    ====================================== */}
+
+    <div className="mb-16">
+
+      <div className="mb-8">
+
+        <span className="text-[#F37405] text-xs font-bold tracking-[2px]">
+          INTERSTATE RELOCATION
+        </span>
+
+        <h3 className="text-2xl md:text-3xl font-extrabold text-[#082D52] mt-3">
+          Moving Services Across South India
+        </h3>
+
+        <p className="text-gray-500 mt-3 leading-7 max-w-2xl">
+          Connecting cities and destinations through reliable
+          household shifting, office relocation and goods transportation.
+        </p>
+
+      </div>
+
+
+      {/* STATE CARDS */}
+
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+
+        {[
+          {
+            name: "Tamil Nadu",
+            number: "01",
+            description: "Local & Interstate Moving",
+          },
+          {
+            name: "Kerala",
+            number: "02",
+            description: "Relocation Services",
+          },
+          {
+            name: "Karnataka",
+            number: "03",
+            description: "Household Transportation",
+          },
+          {
+            name: "Andhra Pradesh",
+            number: "04",
+            description: "Moving & Shifting",
+          },
+        ].map((state) => (
+
+          <div
+            key={state.number}
+            className="relative overflow-hidden bg-[#082D52] rounded-2xl p-5 md:p-7 group hover:bg-[#F37405] transition-all duration-500"
+          >
+
+            {/* BACKGROUND CIRCLE */}
+
+            <div className="absolute -right-10 -top-10 w-32 h-32 rounded-full bg-white/5 group-hover:bg-white/10 transition"></div>
+
+            <div className="relative z-10">
+
+              <div className="flex items-center justify-between">
+
+                <span className="text-[#F58A24] group-hover:text-white/80 font-bold text-sm">
+                  {state.number}
+                </span>
+
+                <span className="w-2.5 h-2.5 rounded-full bg-[#F37405] group-hover:bg-white animate-pulse"></span>
+
+              </div>
+
+              <h4 className="text-white text-lg md:text-xl font-extrabold mt-7">
+                {state.name}
+              </h4>
+
+              <p className="text-white/55 text-xs mt-3 leading-6">
+                {state.description}
+              </p>
+
+              <div className="w-10 h-1 bg-[#F37405] group-hover:bg-white rounded-full mt-5 transition-all"></div>
 
             </div>
 
           </div>
 
+        ))}
 
-          {/* NETWORK VISUAL */}
+      </div>
 
-          <div className="relative z-10 mt-10">
+    </div>
 
-            {/* CENTRAL CHENNAI HUB */}
 
-            <div className="flex justify-center mb-8">
+    {/* =====================================
+        MAJOR TRANSPORTATION ROUTES
+    ====================================== */}
 
-              <div className="flex items-center gap-4 bg-[#F37405] rounded-2xl px-6 py-4 shadow-xl shadow-orange-950/20">
+    <div>
 
-                <div className="w-11 h-11 rounded-full bg-white/20 flex items-center justify-center">
+      <div className="mb-8">
 
-                  <svg className="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-                    <path d="M12 22s8-4.5 8-12a8 8 0 1 0-16 0c0 7.5 8 12 8 12Z"/>
-                    <circle cx="12" cy="10" r="2.5"/>
-                  </svg>
+        <span className="text-[#F37405] text-xs font-bold tracking-[2px]">
+          INTERCITY TRANSPORTATION
+        </span>
 
-                </div>
+        <h3 className="text-2xl md:text-3xl font-extrabold text-[#082D52] mt-3">
+          Our Major Transportation Routes
+        </h3>
 
-                <div>
-                  <p className="text-white/80 text-[10px] font-bold tracking-[2px]">
-                    STARTING HUB
-                  </p>
+        <p className="text-gray-500 mt-3 leading-7 max-w-2xl">
+          Reliable transportation and relocation services
+          between Chennai and Coimbatore in both directions.
+        </p>
 
-                  <h4 className="text-white text-xl font-extrabold">
-                    Chennai
-                  </h4>
-                </div>
+      </div>
 
-              </div>
+
+      {/* ROUTE CARDS */}
+
+      <div className="grid md:grid-cols-2 gap-6">
+
+
+        {/* CHENNAI TO COIMBATORE */}
+
+        <div className="relative overflow-hidden bg-[#082D52] rounded-3xl p-7 md:p-9 shadow-xl group">
+
+          <div className="absolute -right-16 -top-16 w-60 h-60 bg-[#F37405]/15 rounded-full blur-3xl"></div>
+
+          <div className="relative z-10">
+
+            <div className="flex items-center justify-between">
+
+              <span className="text-[#F58A24] text-xs font-bold tracking-[2px]">
+                MAJOR ROUTE 01
+              </span>
+
+              <span className="bg-white/10 text-white text-xs px-4 py-2 rounded-full">
+                Outbound
+              </span>
 
             </div>
 
+            <div className="flex items-center justify-between gap-3 mt-9">
 
-            {/* CONNECTING LINE */}
+              <div>
 
-            <div className="flex justify-center h-9">
-              <div className="network-line"></div>
-            </div>
-
-
-            {/* STATE CARDS */}
-
-            <div className="grid grid-cols-2 gap-4">
-
-              {/* TAMIL NADU */}
-
-              <div className="network-state-card group">
-
-                <div className="flex items-center justify-between">
-
-                  <div className="state-number">01</div>
-
-                  <span className="state-dot"></span>
-
-                </div>
-
-                <h4 className="text-white text-lg font-bold mt-5">
-                  Tamil Nadu
-                </h4>
-
-                <p className="text-white/50 text-xs mt-2">
-                  Moving & Relocation
+                <p className="text-white/45 text-xs font-bold tracking-widest">
+                  FROM
                 </p>
 
-                <div className="state-card-line"></div>
+                <h4 className="text-white text-xl sm:text-2xl md:text-3xl font-extrabold mt-2">
+                  Chennai
+                </h4>
 
               </div>
 
 
-              {/* KERALA */}
+              <div className="flex-1 flex flex-col items-center">
 
-              <div className="network-state-card group">
+                <span className="text-[#F58A24] text-3xl group-hover:translate-x-2 transition-transform duration-500">
+                  →
+                </span>
 
-                <div className="flex items-center justify-between">
-
-                  <div className="state-number">02</div>
-
-                  <span className="state-dot"></span>
-
-                </div>
-
-                <h4 className="text-white text-lg font-bold mt-5">
-                  Kerala
-                </h4>
-
-                <p className="text-white/50 text-xs mt-2">
-                  Moving & Relocation
-                </p>
-
-                <div className="state-card-line"></div>
+                <div className="w-full border-t border-dashed border-white/30 mt-1"></div>
 
               </div>
 
 
-              {/* KARNATAKA */}
+              <div className="text-right">
 
-              <div className="network-state-card group">
-
-                <div className="flex items-center justify-between">
-
-                  <div className="state-number">03</div>
-
-                  <span className="state-dot"></span>
-
-                </div>
-
-                <h4 className="text-white text-lg font-bold mt-5">
-                  Karnataka
-                </h4>
-
-                <p className="text-white/50 text-xs mt-2">
-                  Moving & Relocation
+                <p className="text-white/45 text-xs font-bold tracking-widest">
+                  TO
                 </p>
 
-                <div className="state-card-line"></div>
-
-              </div>
-
-
-              {/* ANDHRA PRADESH */}
-
-              <div className="network-state-card group">
-
-                <div className="flex items-center justify-between">
-
-                  <div className="state-number">04</div>
-
-                  <span className="state-dot"></span>
-
-                </div>
-
-                <h4 className="text-white text-lg font-bold mt-5">
-                  Andhra Pradesh
+                <h4 className="text-white text-xl sm:text-2xl md:text-3xl font-extrabold mt-2">
+                  Coimbatore
                 </h4>
-
-                <p className="text-white/50 text-xs mt-2">
-                  Moving & Relocation
-                </p>
-
-                <div className="state-card-line"></div>
 
               </div>
 
             </div>
 
-          </div>
+            <p className="text-white/60 text-sm leading-7 mt-8">
+              Household shifting, office relocation and goods
+              transportation from Chennai to Coimbatore.
+            </p>
 
-
-          {/* BOTTOM PANEL */}
-
-          <div className="relative z-10 mt-8 pt-6 border-t border-white/15 flex items-center justify-between gap-4">
-
-            <div>
-
-              <p className="text-white font-bold text-sm">
-                Your Journey, Our Responsibility.
-              </p>
-
-              <p className="text-white/45 text-xs mt-1">
-                Connecting destinations across South India.
-              </p>
-
-            </div>
-
-            <div className="text-[#F58A24] text-3xl animate-pulse">
-              ✦
-            </div>
+            <Link
+              href="/contact"
+              className="inline-flex items-center gap-2 text-[#F58A24] font-bold text-sm mt-6 hover:text-white transition"
+            >
+              Enquire About This Route
+              <span className="text-lg">→</span>
+            </Link>
 
           </div>
 
         </div>
 
 
-        {/* FLOATING BADGE */}
+        {/* COIMBATORE TO CHENNAI */}
 
-        <div className="absolute -bottom-6 -left-5 md:-left-8 bg-white shadow-xl rounded-2xl px-6 py-4 border border-gray-100">
+        <div className="relative overflow-hidden bg-[#082D52] rounded-3xl p-7 md:p-9 shadow-xl group">
 
-          <div className="flex items-center gap-3">
+          <div className="absolute -right-16 -top-16 w-60 h-60 bg-blue-400/15 rounded-full blur-3xl"></div>
 
-            <div className="w-11 h-11 bg-orange-50 rounded-full flex items-center justify-center text-[#F37405] text-xl">
-              🚛
+          <div className="relative z-10">
+
+            <div className="flex items-center justify-between">
+
+              <span className="text-[#F58A24] text-xs font-bold tracking-[2px]">
+                MAJOR ROUTE 02
+              </span>
+
+              <span className="bg-white/10 text-white text-xs px-4 py-2 rounded-full">
+                Return Route
+              </span>
+
             </div>
 
-            <div>
-              <p className="text-[#082D52] font-extrabold text-lg">
-                V1 Packers
-              </p>
+            <div className="flex items-center justify-between gap-3 mt-9">
 
-              <p className="text-gray-400 text-xs">
-                Your Moving Partner
-              </p>
+              <div>
+
+                <p className="text-white/45 text-xs font-bold tracking-widest">
+                  FROM
+                </p>
+
+                <h4 className="text-white text-xl sm:text-2xl md:text-3xl font-extrabold mt-2">
+                  Coimbatore
+                </h4>
+
+              </div>
+
+
+              <div className="flex-1 flex flex-col items-center">
+
+                <span className="text-[#F58A24] text-3xl group-hover:translate-x-2 transition-transform duration-500">
+                  →
+                </span>
+
+                <div className="w-full border-t border-dashed border-white/30 mt-1"></div>
+
+              </div>
+
+
+              <div className="text-right">
+
+                <p className="text-white/45 text-xs font-bold tracking-widest">
+                  TO
+                </p>
+
+                <h4 className="text-white text-xl sm:text-2xl md:text-3xl font-extrabold mt-2">
+                  Chennai
+                </h4>
+
+              </div>
+
             </div>
+
+            <p className="text-white/60 text-sm leading-7 mt-8">
+              Convenient household shifting, office relocation
+              and goods transportation from Coimbatore to Chennai.
+            </p>
+
+            <Link
+              href="/contact"
+              className="inline-flex items-center gap-2 text-[#F58A24] font-bold text-sm mt-6 hover:text-white transition"
+            >
+              Enquire About This Route
+              <span className="text-lg">→</span>
+            </Link>
 
           </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    {/* =====================================
+        BOTTOM CTA
+    ====================================== */}
+
+    <div className="mt-16 bg-white border border-gray-100 rounded-3xl p-8 md:p-10 shadow-sm">
+
+      <div className="flex flex-col md:flex-row items-center justify-between gap-7">
+
+        <div className="text-center md:text-left">
+
+          <span className="text-[#F37405] text-xs font-bold tracking-[2px]">
+            PLAN YOUR NEXT MOVE
+          </span>
+
+          <h3 className="text-2xl md:text-3xl font-extrabold text-[#082D52] mt-3">
+            Moving Anywhere? We're Ready.
+          </h3>
+
+          <p className="text-gray-500 mt-3 leading-7">
+            Contact our team for household shifting,
+            office relocation and transportation services.
+          </p>
+
+        </div>
+
+        <div className="flex flex-wrap justify-center gap-3">
+
+          <a
+            href="tel:7200002310"
+            className="bg-[#082D52] text-white px-7 py-4 rounded-full font-bold hover:bg-[#F37405] transition-all"
+          >
+            Call Now
+          </a>
+
+          <a
+            href="https://wa.me/917200002310"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-[#F37405] text-white px-7 py-4 rounded-full font-bold hover:bg-[#082D52] transition-all"
+          >
+            WhatsApp Us
+          </a>
 
         </div>
 
@@ -1548,69 +1639,7 @@ export default function Home() {
    <Reviews />
 
 
-      {/* =====================================
-          GALLERY SECTION
-      ====================================== */}
-
-      <section className="section-padding bg-white">
-
-        <div className="container-main">
-
-          <div className="text-center mb-14">
-
-            <span className="section-tag">
-              OUR GALLERY
-            </span>
-
-            <h2 className="section-title mt-4">
-              Our Moving Activities
-            </h2>
-
-            <p className="section-description mt-4">
-              Explore our packing, transportation and relocation activities.
-            </p>
-
-          </div>
-
-
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-5">
-
-            {gallery.map((image, index) => (
-
-              <div
-                key={index}
-                className="relative h-48 sm:h-64 md:h-72 overflow-hidden rounded-2xl group bg-gray-100"
-              >
-
-                <img
-                  src={image}
-                  alt={`V1 Packers and Movers gallery ${index + 1}`}
-                  className="w-full h-full object-cover group-hover:scale-110 transition duration-500"
-                />
-
-                <div className="absolute inset-0 bg-gradient-to-t from-[#082D52]/50 to-transparent opacity-0 group-hover:opacity-100 transition" />
-
-              </div>
-
-            ))}
-
-          </div>
-
-
-          <div className="text-center mt-12">
-
-            <Link
-              href="/gallery"
-              className="inline-block bg-[#082D52] text-white px-9 py-4 rounded-full font-bold hover:bg-[#F37405] transition"
-            >
-              View Full Gallery →
-            </Link>
-
-          </div>
-
-        </div>
-
-      </section>
+   <GalleryCarousel gallery={gallery} />
 
 
       {/* =====================================
@@ -1644,7 +1673,7 @@ export default function Home() {
             </a>
 
             <a
-              href="https://wa.me/917200002310"
+              href="https://wa.me/919444414331"
               target="_blank"
               rel="noopener noreferrer"
               className="border border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-[#082D52] transition"
