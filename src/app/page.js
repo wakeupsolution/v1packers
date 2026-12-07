@@ -1205,7 +1205,7 @@ export default function Home() {
           </a>
 
           <a
-            href="https://wa.me/917200002310"
+            href="https://wa.me/919444414331"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-[#F37405] text-white px-7 py-4 rounded-full font-bold hover:bg-[#082D52] transition-all"
