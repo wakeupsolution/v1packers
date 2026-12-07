@@ -1,8 +1,9 @@
+"use client"
 import Link from "next/link";
 import HeroSlider from "@/components/HeroSlider";
 import Reviews from "@/components/Reviews";
 import GalleryCarousel from "@/components/GalleryCarousel";
-
+import { handleSubmit } from "../app/lib/handleSubmit";
 const services = [
   {
     iconType: "house",
@@ -459,11 +460,7 @@ export default function Home() {
               </p>
 
 
-              <form
-                action="https://formsubmit.co/arunpackersandmovers64@gmail.com"
-                method="POST"
-                className="grid grid-cols-1 sm:grid-cols-2 gap-5 mt-7"
-              >
+         <form onSubmit={(e) => handleSubmit(e, "/api/send-enquiry")}>
 
                 <input
                   type="hidden"

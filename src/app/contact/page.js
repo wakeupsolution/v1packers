@@ -3,14 +3,16 @@
 import Link from "next/link";
 import { useState, useEffect } from "react";
 
+
 /* =========================================
    CONTACT DETAILS
 ========================================= */
 
 const contactDetails = {
-  phone1: "7200002310",
-  phone2: "9444414331",
-  email: "v1packersandmoverschennai@gmail.com",
+  phone1: "7871995823",
+  phone2: "7871995824",
+  // email: "v1packersandmoverschennai@gmail.com",
+  email:"rajhussain1042003@gmail.com",
   address: "Chennai, Tamil Nadu, India",
 };
 

@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-
+import {handleSubmit} from "../app/lib/handleSubmit";
 const areas = [
   "Medavakkam",
   "Sholinganallur",
@@ -110,7 +110,7 @@ Location Page: ${location}
 Thank you.
     `;
 
-    const whatsappURL = `https://wa.me/919444414331?text=${encodeURIComponent(
+    const whatsappURL = `https://wa.me/7871995823?text=${encodeURIComponent(
       whatsappMessage
     )}`;
 
