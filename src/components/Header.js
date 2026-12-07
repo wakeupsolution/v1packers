@@ -1,8 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+
 import { useState } from "react";
+
+export const instant = false;
 
 const navLinks = [
   { name: "Home", href: "/" },
@@ -50,7 +52,7 @@ function SocialIcon({ type }) {
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const pathname = usePathname();
+
 
   const closeMenu = () => setMenuOpen(false);
 
@@ -138,22 +140,16 @@ export default function Header() {
             {/* DESKTOP NAVIGATION */}
             <nav className="hidden lg:flex items-center gap-7 xl:gap-9">
 
-              {navLinks.map((item) => {
-                const active = pathname === item.href;
-
-                return (
-                  <Link
-                    key={item.name}
-                    href={item.href}
-                    className={`v1-nav-link ${
-                      active ? "v1-nav-active" : ""
-                    }`}
-                  >
-                    <span>{item.name}</span>
-                    <span className="nav-underline" />
-                  </Link>
-                );
-              })}
+             {navLinks.map((item) => (
+  <Link
+    key={item.name}
+    href={item.href}
+    className="v1-nav-link"
+  >
+    <span>{item.name}</span>
+    <span className="nav-underline" />
+  </Link>
+))}
 
             </nav>
 
@@ -227,24 +223,22 @@ export default function Header() {
           </div>
 
           <nav>
-            {navLinks.map((item, index) => {
-              const active = pathname === item.href;
-
-              return (
-                <Link
-                  key={item.name}
-                  href={item.href}
-                  onClick={closeMenu}
-                  style={{ transitionDelay: menuOpen ? `${index * 65}ms` : "0ms" }}
-                  className={`v1-mobile-link ${
-                    menuOpen ? "mobile-link-visible" : ""
-                  } ${active ? "mobile-link-active" : ""}`}
-                >
-                  <span>{item.name}</span>
-                  <span className="text-[#F37405]">↗</span>
-                </Link>
-              );
-            })}
+            {navLinks.map((item, index) => (
+  <Link
+    key={item.name}
+    href={item.href}
+    onClick={closeMenu}
+    style={{
+      transitionDelay: menuOpen ? `${index * 65}ms` : "0ms",
+    }}
+    className={`v1-mobile-link ${
+      menuOpen ? "mobile-link-visible" : ""
+    }`}
+  >
+    <span>{item.name}</span>
+    <span className="text-[#F37405]">↗</span>
+  </Link>
+))}
           </nav>
 
           {/* MOBILE CONTACT CARD */}

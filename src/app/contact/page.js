@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 /* =========================================
    CONTACT DETAILS
@@ -68,6 +68,22 @@ function ContactIcon({ type }) {
 ========================================= */
 
 export default function Contact() {
+const [today, setToday] = useState("");
+
+useEffect(() => {
+  const currentDate = new Date();
+
+  const formattedDate = [
+    currentDate.getFullYear(),
+    String(currentDate.getMonth() + 1).padStart(2, "0"),
+    String(currentDate.getDate()).padStart(2, "0"),
+  ].join("-");
+
+  setToday(formattedDate);
+}, []);
+
+
+
 
   const [formData, setFormData] = useState({
     name: "",
@@ -663,24 +679,21 @@ Additional Details: ${formData.message}
 
                   {/* DATE */}
 
-                  <div>
+                 <div>
+  <label className="contact-label">
+    Preferred Shifting Date *
+  </label>
 
-                    <label className="contact-label">
-                      Preferred Shifting Date *
-                    </label>
-
-                    <input
-                      type="date"
-                      name="date"
-                      value={formData.date}
-                      onChange={handleChange}
-                      min={new Date().toLocaleDateString("en-CA")}
-                      required
-                      className="contact-input"
-                    />
-
-                  </div>
-
+  <input
+    type="date"
+    name="date"
+    value={formData.date}
+    onChange={handleChange}
+    min={today || undefined}
+    required
+    className="contact-input"
+  />
+</div>
 
 
                   {/* MESSAGE */}
