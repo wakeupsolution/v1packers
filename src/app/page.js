@@ -600,12 +600,14 @@ export default function Home() {
 
                 {/* SUBMIT */}
 
-                <button
-                  type="submit"
-                  className="sm:col-span-2 bg-[#F37405] text-white py-4 rounded-full font-bold text-base hover:bg-[#082D52] transition duration-300 shadow-lg shadow-orange-100"
-                >
-                  Get My Free Moving Quote →
-                </button>
+             <div className="sm:col-span-2 flex justify-center mt-6">
+  <button
+    type="submit"
+    className="w-full sm:w-auto px-10 bg-[#F37405] text-white py-4 rounded-full font-bold text-base hover:bg-[#082D52] transition duration-300 shadow-lg shadow-orange-100"
+  >
+    Get My Free Moving Quote →
+  </button>
+</div>
 
               </form>
 
