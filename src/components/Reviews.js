@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
 
 const reviews = [
@@ -99,12 +99,49 @@ function LikeIcon({ liked }) {
 export default function Reviews() {
   const [isLiked, setIsLiked] = useState(false);
 
-  // Demo starting count
-  const totalLikes = 60 + (isLiked ? 1 : 0);
 
-  const handleOverallLike = () => {
-    setIsLiked((previous) => !previous);
-  };
+const [totalLikes, setTotalLikes] = useState(60);
+
+// Load saved likes when the component opens
+useEffect(() => {
+  const savedLikes = localStorage.getItem("v1-review-likes");
+  const savedLiked = localStorage.getItem("v1-review-liked");
+
+  if (savedLikes !== null) {
+    setTotalLikes(Number(savedLikes));
+  }
+
+  if (savedLiked === "true") {
+    setIsLiked(true);
+  }
+}, []);
+
+// Like and unlike reviews
+const handleOverallLike = () => {
+  if (isLiked) {
+    const updatedLikes = totalLikes - 1;
+
+    setTotalLikes(updatedLikes);
+    setIsLiked(false);
+
+    localStorage.setItem("v1-review-likes", updatedLikes);
+    localStorage.setItem("v1-review-liked", "false");
+  } else {
+    const updatedLikes = totalLikes + 1;
+
+    setTotalLikes(updatedLikes);
+    setIsLiked(true);
+
+    localStorage.setItem("v1-review-likes", updatedLikes);
+    localStorage.setItem("v1-review-liked", "true");
+  }
+};
+
+
+  // Demo starting count
+
+
+ 
 
   // Replace with your actual Google Business Profile review URL.
   const googleReviewUrl =
@@ -228,7 +265,7 @@ export default function Reviews() {
         </div>
 
         {/* ONE COMMON LIKE BUTTON */}
-        <div className="overall-review-like">
+        {/* <div className="overall-review-like">
 
           <h3>Found These Reviews Helpful?</h3>
 
@@ -257,7 +294,7 @@ export default function Reviews() {
             People found our reviews helpful
           </span>
 
-        </div>
+        </div> */}
 
         {/* BOTTOM CTA */}
         <div className="reviews-bottom-cta">
