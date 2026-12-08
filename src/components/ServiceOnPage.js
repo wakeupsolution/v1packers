@@ -89,34 +89,7 @@ export default function ServiceOnPage({
   };
 
   // WhatsApp form submission
-  const handleSubmit = (e) => {
-    e.preventDefault();
-
-    const whatsappMessage = `
-Hello V1 Packers & Movers Chennai,
-
-I would like to enquire about ${replaceLocation(service.name)}.
-
-Name: ${formData.name}
-Mobile Number: ${formData.phone}
-Email: ${formData.email}
-Moving From: ${formData.from}
-Moving To: ${formData.to}
-Moving Date: ${formData.date}
-Requirements: ${formData.message}
-
-Location Page: ${location}
-
-Thank you.
-    `;
-
-    const whatsappURL = `https://wa.me/7871995823?text=${encodeURIComponent(
-      whatsappMessage
-    )}`;
-
-    window.open(whatsappURL, "_blank");
-  };
-
+  
   // Service validation
   if (!service) {
     return (
@@ -215,7 +188,7 @@ Thank you.
               Share your requirements. Our team will contact you.
             </p>
 
-            <form onSubmit={handleSubmit} className="space-y-4">
+               <form onSubmit={(e) => handleSubmit(e, "/api/send-enquiry")}>
 
               <input
                 type="text"

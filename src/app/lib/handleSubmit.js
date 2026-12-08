@@ -15,6 +15,7 @@ export const handleSubmit = async (e, endpoint, onSuccess) => {
     });
 
     const result = await response.json();
+   
 
     if (!response.ok) {
       throw new Error(result.message || "Failed to submit enquiry");
@@ -33,3 +34,4 @@ export const handleSubmit = async (e, endpoint, onSuccess) => {
     alert(error.message || "Something went wrong");
   }
 };
+
